@@ -1,0 +1,193 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: #590000d8;
+}
+
+header {
+    background: #7d0404;
+    color: #ac0000;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 0.5rem;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li a{
+    color: #e04d4daa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover{
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+section {
+    padding: 2rem;
+    margin: 1rem;
+    background: rgb(111, 39, 39);
+    border-radius: 8px;
+    box-shadow: 0 8px 16px #6d3838;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+section:hover {
+  transform: translateX(5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+#Sinopse {
+  background-image: url('fundo01.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 50px;
+  color: white;
+}
+
+#trailer {
+  background-image: url('fundo01.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 50px;
+  color: white;
+}
+
+#elenco {
+  background-image: url('fundo01.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 50px;
+  color: white;
+}
+
+#curiosidade {
+  background-image: url('fundo01.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 50px;
+  color: white;
+}
+
+#galeria {
+  background-image: url('fundo01.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 50px;
+  color: white;
+}
+
+#contato {
+    background-image: url('fundo01.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 50px;
+    color: white;
+}
+
+.container{
+    max-width: 800px;
+    margin:  0 auto;
+}
+
+h2 {
+    margin-bottom: 1rem;
+}
+
+.sinopse {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.trailer {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid rgb(0, 0, 0);
+}
+
+.elenco {
+    flex: 1;
+}
+
+.curiosidade h2 {
+    margin-bottom: 0.5rem;
+}
+
+.curiosidade p{
+    font-size: 1rem;
+    color: #ffffff;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px;
+    overflow-x: scroll;
+}
+
+.card {
+    min-width: 150px;
+    width: 100px !important;
+    background: #774886;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    justify-content: space-around;
+    background: linear-gradient(to top, #000000, #8a0d0d);
+}
+
+.card h3 {
+ text-align: center;
+ font-size: 15px;
+}   
+.card h3{
+ text-align: center;
+ font-size: 15px;
+}
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgb(0,0,0,0.1);
+}
+
+.card i{
+    font-size: 1rem;
+    color: #ffffff;
+}
+
+.cards::-webkit-scrollbar {
+  width: 16px;
+}
+
+.cards::-webkit-scrollbar-track {
+  background-color: #a70202;
+  border-radius: 100px;
+}
+
+.cards::-webkit-scrollbar-thumb {
+  background-color: #000000;
+  border-radius: 100px;
+}
